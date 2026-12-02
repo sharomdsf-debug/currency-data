@@ -1,6 +1,6 @@
 {
   "project_name": "ASOR TJ",
-  "last_updated": "🔹 2.Декабр 08:04",
+  "last_updated": "🔹 2.Декабр 17:01",
   "base_currency": "TJS",
   "status": "success",
   "rates": [
@@ -35,15 +35,15 @@
       "bank_id": "amonatbonk",
       "currencies": {
         "USD": {
-          "buy": "9.2200",
-          "sell": "9.3200"
+          "buy": "9.2500",
+          "sell": "9.3500"
         },
         "EUR": {
           "buy": "10.0500",
           "sell": "10.2000"
         },
         "RUB": {
-          "buy": "0.1116",
+          "buy": "0.1121",
           "sell": "0.1136"
         },
         "CNY": {
@@ -69,7 +69,7 @@
           "sell": "10.3000"
         },
         "RUB": {
-          "buy": "0.1116",
+          "buy": "0.1113",
           "sell": "0.1140"
         },
         "CNY": {
@@ -113,16 +113,16 @@
       "bank_id": "eskhata",
       "currencies": {
         "USD": {
-          "buy": "9.2400",
-          "sell": "9.3400"
+          "buy": "9.2500",
+          "sell": "9.3500"
         },
         "EUR": {
-          "buy": "10.0200",
-          "sell": "10.2200"
+          "buy": "10.0100",
+          "sell": "10.2100"
         },
         "RUB": {
-          "buy": "0.1116",
-          "sell": "0.1136"
+          "buy": "0.1121",
+          "sell": "0.1141"
         },
         "CNY": {
           "buy": "0.0000",
@@ -147,7 +147,7 @@
           "sell": "11.5000"
         },
         "RUB": {
-          "buy": "0.1116",
+          "buy": "0.1121",
           "sell": "0.1250"
         },
         "CNY": {
@@ -165,8 +165,8 @@
       "bank_id": "spitamen",
       "currencies": {
         "USD": {
-          "buy": "9.2600",
-          "sell": "9.3400"
+          "buy": "9.2800",
+          "sell": "9.3600"
         },
         "EUR": {
           "buy": "9.9500",

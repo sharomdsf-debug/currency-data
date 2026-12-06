@@ -1,6 +1,6 @@
 {
   "project_name": "ASOR TJ",
-  "last_updated": "🔹 6.Декабр 17:03",
+  "last_updated": "🔹 7.Декабр 00:13",
   "base_currency": "TJS",
   "status": "success",
   "rates": [
@@ -199,8 +199,8 @@
           "sell": "0.0000"
         },
         "RUB": {
-          "buy": "0.0800",
-          "sell": "0.0900"
+          "buy": "0.0700",
+          "sell": "0.1600"
         },
         "CNY": {
           "buy": "0.0000",
@@ -504,15 +504,15 @@
       "currencies": {
         "USD": {
           "buy": "9.2500",
-          "sell": "9.3300"
+          "sell": "9.3500"
         },
         "EUR": {
-          "buy": "9.9700",
-          "sell": "10.1700"
+          "buy": "10.0000",
+          "sell": "10.2000"
         },
         "RUB": {
-          "buy": "0.1113",
-          "sell": "0.1141"
+          "buy": "0.1114",
+          "sell": "0.1136"
         },
         "CNY": {
           "buy": "0.0000",

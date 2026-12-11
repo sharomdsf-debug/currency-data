@@ -1,6 +1,6 @@
 {
   "project_name": "ASOR TJ",
-  "last_updated": "🔹 11.Декабр 17:00",
+  "last_updated": "🔹 12.Декабр 00:10",
   "base_currency": "TJS",
   "status": "success",
   "rates": [
@@ -113,8 +113,8 @@
       "bank_id": "eskhata",
       "currencies": {
         "USD": {
-          "buy": "9.2100",
-          "sell": "9.3100"
+          "buy": "9.2000",
+          "sell": "9.3000"
         },
         "EUR": {
           "buy": "9.8900",

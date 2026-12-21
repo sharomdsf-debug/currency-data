@@ -1,6 +1,6 @@
 {
   "project_name": "ASOR TJ",
-  "last_updated": "🔹 21.Декабр 00:10",
+  "last_updated": "🔹 21.Декабр 08:00",
   "base_currency": "TJS",
   "status": "success",
   "rates": [
@@ -191,12 +191,12 @@
       "bank_id": "imon",
       "currencies": {
         "USD": {
-          "buy": "0.0000",
-          "sell": "0.0000"
+          "buy": "9.2100",
+          "sell": "9.2900"
         },
         "EUR": {
-          "buy": "0.0000",
-          "sell": "0.0000"
+          "buy": "9.7600",
+          "sell": "9.9500"
         },
         "RUB": {
           "buy": "0.1108",

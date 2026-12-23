@@ -1,6 +1,6 @@
 {
   "project_name": "ASOR TJ",
-  "last_updated": "🔹 23.Декабр 17:00",
+  "last_updated": "🔹 24.Декабр 00:10",
   "base_currency": "TJS",
   "status": "success",
   "rates": [
@@ -256,7 +256,7 @@
         },
         "CNY": {
           "buy": "1.3421",
-          "sell": "1.4065"
+          "sell": "1.4064"
         },
         "KZT": {
           "buy": "0.0000",
